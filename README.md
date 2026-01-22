@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there, I'm Oleksandr Bilous 👋
 
-<!--
-**KostSasha/KostSasha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 AI Automation Architect | Python Backend Developer
 
-Here are some ideas to get you started:
+I build autonomous systems that replace manual labor with Code + AI.
+Previously managed 50+ Linux servers for blockchain networks. Now I engineer business logic.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech Stack
+
+* **Core:** Python (FastAPI, Pandas), Bash
+* **Automation:** n8n, Make.com, Webhooks
+* **AI Engineering:** OpenAI API, Anthropic, LangChain, RAG (Qdrant/Pinecone)
+* **Infrastructure:** Docker, Ubuntu/Linux, Hetzner
+* **Tools:** Git, Jira, Postman
+
+---
+
+### 📂 What I'm Working On
+
+* **OptiAI.pro** — SaaS platform for business automation (Private Repo).
+* **AI Content Pipeline** — Automated video generation using GPT-4 + ElevenLabs + CapCut.
+* **Smart Support Agent** — Telegram bot with RAG memory (Qdrant) for answering customer FAQs.
+
+---
+
+### 📫 Connect with Me
+
+* [LinkedIn](https://www.linkedin.com/in/oleksandr-bilous-automation/)
+* Email: sasha220709@gmail.com
