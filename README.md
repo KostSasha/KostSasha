@@ -80,6 +80,6 @@ over, not an add-on.
 
 ## Contact
 
-📧 sasha220709@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/oleksandr-bilous-automation/) 
+💼 [LinkedIn](https://www.linkedin.com/in/oleksandr-bilous-automation/) 
 
 Open to Senior AI Solutions Architect, AI Architect and Lead AI Engineer roles — remote.
